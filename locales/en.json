@@ -1,0 +1,15 @@
+{
+  "welcome": "Welcome",
+  "login": "Login",
+  "logout": "Logout",
+  "start_workout": "Start Workout",
+  "workout": {
+    "title": "Workout",
+    "final_session": "Final Session",
+    "rest_timer": "Rest Timer",
+    "log_set": "Log Set",
+    "extra_set": "+1 Extra Set",
+    "reps": "Reps",
+    "kg": "Kg"
+  }
+}

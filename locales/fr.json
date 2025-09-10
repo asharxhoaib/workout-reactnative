@@ -1,0 +1,15 @@
+{
+  "welcome": "Bienvenue",
+  "login": "Connexion",
+  "logout": "Déconnexion",
+  "start_workout": "Commencer l'entraînement",
+  "workout": {
+    "title": "Entraînement",
+    "final_session": "Session finale",
+    "rest_timer": "Minuteur de repos",
+    "log_set": "Enregistrer la série",
+    "extra_set": "+1 série supplémentaire",
+    "reps": "Répétitions",
+    "kg": "Kg"
+  }
+}
